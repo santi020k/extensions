@@ -1,0 +1,22 @@
+{
+  "repository": "santi020k/extensions",
+  "default_branch": "main",
+  "local_refs": {
+    "refs/heads/ci/quality-v2-adoption": "d5f765c8078f2cfd1c4b31441105ceab5d003aaf",
+    "refs/heads/dep-beacon-1.0.0": "74ab2c9226b5758b58c352a1f9876bbb88f559d3",
+    "refs/heads/dep-beacon-1.0.1": "0d5fae98abb9cbbf52a0a7f070203f09462a9e91",
+    "refs/heads/main": "0d5fae98abb9cbbf52a0a7f070203f09462a9e91",
+    "refs/heads/santi020k-theme-1.0.0": "7fcfd15373245d9e7628008a4b2b1f5db3ae386c"
+  },
+  "worktrees": [
+    {
+      "name": "Projects/santi020k/extensions",
+      "branch": "dep-beacon-1.0.0",
+      "head": "74ab2c9226b5758b58c352a1f9876bbb88f559d3",
+      "staged_snapshot": null,
+      "working_snapshot": "1b78391572e62169dfc80022a374d483d7d88d14",
+      "files_changed": 6
+    }
+  ],
+  "stashes": []
+}
